@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Aditya Chevuri 
 
-<!--
-**AdityaChevuri/AdityaChevuri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Engineering Student
 
-Here are some ideas to get you started:
+💻 Interested in Software Development and Technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- Currently learning Python and Web Development.
+- Practicing Data Structures and Algorithms.
+- Building beginner-friendly programming projects.
+- Improving my problem-solving skills.
+
+## 🛠️ Technical Skills
+
+- Python
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+
+## 📂 My Projects
+
+### ATM Simulation System
+A Python-based ATM application featuring:
+- PIN Authentication
+- Deposit and Withdrawal
+- Balance Management
+- Transaction History
+- File Handling
+
+[View Project](https://github.com/AdityaChevuri/ATM-Simulation)
+
+## 🎯 2027 Goals
+
+- Improve Python programming.
+- Solve coding problems regularly.
+- Build real-world projects.
+- Prepare for software engineering opportunities.
+
+## 📫 Connect With Me
+
+- GitHub: [AdityaChevuri](https://github.com/AdityaChevuri)
